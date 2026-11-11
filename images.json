@@ -1,0 +1,233 @@
+[
+  {
+    "id": "IMG-001",
+    "file": "images/IMG-001.webp",
+    "section": "開場主視覺",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "",
+    "prompt": "A long rustic wooden private-dining table in a cozy Taiwanese home kitchen restaurant, overhead three-quarter view, laid with a generous Kinmen island feast: a clay pot of silky Cantonese-style congee with meatballs and fish slices, a plate of wok-fried instant noodles with cabbage and egg, crispy fried small oysters, a platter of sorghum-liquor marinated raw crab with red chili and garlic, cut squares of peanut candy, small Chinese tea cups with amber oolong, a smartphone resting casually beside a teapot, warm late-morning sunlight through wooden lattice windows, inviting and abundant, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "一桌金門味，等你入座",
+    "alt": "木桌上擺滿金門家常菜：廣東粥、炒泡麵、石蚵、嗆蟹、貢糖與兩杯茶，旁邊放著一支手機"
+  },
+  {
+    "id": "IMG-002",
+    "file": "images/IMG-002.webp",
+    "section": "四大主題・享受美食",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "Close-up of a middle-aged Taiwanese woman chef's hands in a white chef coat placing a steaming earthenware pot of home-style Kinmen seafood dish onto a wooden dining table, guests' blurred silhouettes in background, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "主題一｜享受美食",
+    "alt": "主廚雙手端上一鍋熱騰騰的料理"
+  },
+  {
+    "id": "IMG-003",
+    "file": "images/IMG-003.webp",
+    "section": "四大主題・學習 AI",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "Three cheerful Taiwanese adults in their 40s to 60s sitting at a wooden dining table after a meal, leaning in together to look at a smartphone screen glowing with a colorful web page and music waveform, half-finished tea cups and plates around them, candid laughter, warm restaurant interior, screen content abstract and unreadable, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "主題二｜學習 AI",
+    "alt": "餐桌旁，幾位中年朋友拿著手機一起看螢幕上的作品"
+  },
+  {
+    "id": "IMG-004",
+    "file": "images/IMG-004.webp",
+    "section": "四大主題・品茶",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "An elegant Taiwanese tea ceremony setup on a dark wooden table: Yixing clay teapot, small white porcelain cups with golden oolong tea, a bamboo tea scoop with rolled tea leaves, linen runner, a single small flower in a ceramic vase, a wisp of steam, calm and meditative, soft side light, photorealistic editorial still-life photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "主題三｜餐前餐後茶席",
+    "alt": "木桌上的茶席：紫砂壺、白瓷杯、茶荷與一枝小花"
+  },
+  {
+    "id": "IMG-005",
+    "file": "images/IMG-005.webp",
+    "section": "四大主題・音樂藝術",
+    "type": "概念",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "A violin resting on a wooden chair beside an open sketchbook with watercolor brush strokes of island landscape, a smartphone showing an abstract audio waveform, cup of tea, in the corner of a warm home-style restaurant, artistic and intimate atmosphere, photorealistic editorial lifestyle photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "主題四｜音樂藝術賞析與創作",
+    "alt": "餐廳一角：小提琴、素描本與手機上的音樂波形"
+  },
+  {
+    "id": "IMG-006",
+    "file": "images/IMG-006.webp",
+    "section": "主廚介紹",
+    "type": "概念（之後可換成秋瑩姐本人照片合成）",
+    "ratio": "4:5",
+    "ref": "秋瑩姐本人照片（若有，請提供作臉部參考）",
+    "prompt": "Environmental portrait of a warm, confident Taiwanese woman in her early 50s, short neat black hair, wearing a crisp white double-breasted chef coat and a dark apron, arms gently crossed, genuine friendly smile, standing in a clean home-style restaurant kitchen with copper pots and a steaming wok softly blurred behind her, waist-up, eye-level, natural window light, photorealistic, 85mm portrait lens, no text, no logos, no watermark",
+    "caption": "KR 養生廚房主廚　秋瑩姐",
+    "alt": "穿白色廚師服、笑容溫暖的中年女主廚，雙手交握站在廚房裡"
+  },
+  {
+    "id": "IMG-007",
+    "file": "images/IMG-007.webp",
+    "section": "老闆娘三絕・金門廣東粥",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "A white ceramic bowl of Kinmen-style Cantonese congee so silky the rice grains have dissolved into a smooth creamy porridge, topped with pork meatballs, thin slices of pork liver, tender white fish slices, chopped scallions and white pepper, Chinese soup spoon lifting a glossy spoonful, short chewy Kinmen fried dough sticks on the side, wooden table, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "一絕｜金門廣東粥",
+    "alt": "綿密米湯的廣東粥，配肉丸、豬肝、魚片與蔥花"
+  },
+  {
+    "id": "IMG-008",
+    "file": "images/IMG-008.webp",
+    "section": "老闆娘三絕・金酒咖啡",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "A clear heat-proof glass cup of rich black coffee with a thin layer of crema, a small ceramic shot cup of clear Kinmen sorghum liquor being poured into it creating a subtle swirl, roasted coffee beans and dried red sorghum grain stalks scattered on a dark wooden bar counter, moody warm lighting, aromatic steam, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "二絕｜金酒咖啡",
+    "alt": "玻璃杯中的咖啡，旁邊一小杯金門高粱酒"
+  },
+  {
+    "id": "IMG-009",
+    "file": "images/IMG-009.webp",
+    "section": "老闆娘三絕・戰地金門炒泡麵",
+    "type": "實景修飾",
+    "ratio": "4:3",
+    "ref": "",
+    "prompt": "Authentic Kinmen-style stir-fried instant noodles served on a dented vintage enamel military mess tray, glossy wok-tossed curly noodles with cabbage, pork slices, a crispy-edged fried egg on top, sliced red chili and scallions, wok hei smoke rising, rugged nostalgic island atmosphere, granite stone surface, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "三絕｜戰地金門炒泡麵",
+    "alt": "鐵盤上的炒泡麵，配高麗菜、荷包蛋與辣椒"
+  },
+  {
+    "id": "IMG-010",
+    "file": "images/IMG-010.webp",
+    "section": "金門物產誌・石蚵（海蚵）",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "A plate of small plump Kinmen stone-pillar oysters, glistening and fresh, some made into a classic oyster omelette with eggs and greens, granite stone pillars of an intertidal oyster farm softly visible in background, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "石蚵（海蚵）",
+    "alt": "金門最具代表的海產：花崗岩石柱養殖，小而飽滿"
+  },
+  {
+    "id": "IMG-011",
+    "file": "images/IMG-011.webp",
+    "section": "金門物產誌・金門高粱嗆蟹",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "A platter of halved raw marinated crab soaked in Kinmen sorghum liquor and soy sauce, bright orange roe, sliced red chili and garlic, glossy marinade, on a dark ceramic plate, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "金門高粱嗆蟹",
+    "alt": "高粱酒醃製的生食級嗆蟹，酒香四溢"
+  },
+  {
+    "id": "IMG-012",
+    "file": "images/IMG-012.webp",
+    "section": "金門物產誌・海菜",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "A bowl of Kinmen seaweed egg-drop soup with dark green crisp seaweed and silky egg ribbons, plus a small side dish of cold seaweed salad with sesame, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "海菜",
+    "alt": "沿海海菜口感爽脆，煮湯、涼拌、炒蛋都好"
+  },
+  {
+    "id": "IMG-013",
+    "file": "images/IMG-013.webp",
+    "section": "金門物產誌・金門油條",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "Short, plump Kinmen-style fried dough sticks with a bready chewy interior, one torn open to show soft texture, on a bamboo steamer paper next to a bowl of congee, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "金門油條",
+    "alt": "短、胖、有嚼勁，像麵包一樣的油條"
+  },
+  {
+    "id": "IMG-014",
+    "file": "images/IMG-014.webp",
+    "section": "金門物產誌・蚵嗲",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "Golden deep-fried Kinmen oyster fritters (o-a-tea), crispy batter cracked open revealing plump oysters, chives and pork filling, on paper in a street-stall setting, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "蚵嗲",
+    "alt": "外皮酥脆、餡料飽滿的金門蚵嗲"
+  },
+  {
+    "id": "IMG-015",
+    "file": "images/IMG-015.webp",
+    "section": "金門物產誌・酒糟牛肉麵",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "A bowl of Kinmen beef noodle soup with thin slices of pink fresh beef just blanched in clear hot broth, noodles, scallions and ginger, steam rising, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "酒糟牛肉麵",
+    "alt": "金門酒糟飼養的牛，現沖溫體牛肉湯"
+  },
+  {
+    "id": "IMG-016",
+    "file": "images/IMG-016.webp",
+    "section": "金門物產誌・金門高粱酒",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "A clear glass of Kinmen sorghum liquor beside a traditional ceramic liquor bottle without any label, bundles of red sorghum grain heads on a wooden barrel, golden hour light, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "金門高粱酒",
+    "alt": "在地旱地高粱與古法釀製的台灣白酒代表"
+  },
+  {
+    "id": "IMG-017",
+    "file": "images/IMG-017.webp",
+    "section": "金門物產誌・貢糖",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "An assortment of traditional Kinmen peanut candy (gong tang): plain, black sesame, rolled pork-trotter style, and bamboo-leaf wrapped pieces, arranged on a tea tray with a cup of oolong, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "貢糖",
+    "alt": "原味、黑芝麻、豬腳、竹葉貢糖，香酥入口即化"
+  },
+  {
+    "id": "IMG-018",
+    "file": "images/IMG-018.webp",
+    "section": "金門物產誌・牛肉乾與牛肉角",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "Glossy cubes and strips of moist Kinmen beef jerky glazed with sorghum-liquor marinade, sesame seeds, on parchment paper on a wooden board, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "牛肉乾與牛肉角",
+    "alt": "高粱酒或漢方醬汁醃製烘烤，濕潤有嚼勁"
+  },
+  {
+    "id": "IMG-019",
+    "file": "images/IMG-019.webp",
+    "section": "金門物產誌・金門手工麵線",
+    "type": "實景修飾",
+    "ratio": "1:1",
+    "ref": "",
+    "prompt": "Strands of handmade Kinmen wheat vermicelli hanging on bamboo poles drying in the bright island sun, plus a bowl of cooked vermicelli with oysters in front, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "金門手工麵線",
+    "alt": "純手工、不加鹽、天然日曬"
+  },
+  {
+    "id": "IMG-020",
+    "file": "images/IMG-020.webp",
+    "section": "轉傳區・直式 EDM 底圖",
+    "type": "概念",
+    "ratio": "4:5",
+    "ref": "",
+    "prompt": "Vertical composition of a Kinmen home-style feast and tea set on a wooden table seen from above, congee, fried instant noodles, coffee glass with sorghum liquor, peanut candy, smartphone, generous empty warm-toned space in the top third for headline overlay, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "直式 EDM 底圖（LINE／限動）",
+    "alt": "金門家常菜餐桌與茶席的直式構圖，上方留白放標題"
+  },
+  {
+    "id": "IMG-021",
+    "file": "images/IMG-021.webp",
+    "section": "轉傳區・橫式 EDM 底圖",
+    "type": "概念",
+    "ratio": "16:9",
+    "ref": "",
+    "prompt": "Wide horizontal shot of a cozy private-kitchen dining table set for twenty guests, Kinmen dishes and tea cups, warm lights, the right 40 percent left as soft out-of-focus wall for text overlay, photorealistic editorial food photography, shot on full-frame camera with 50mm lens, natural window light from the left, warm amber tones, shallow depth of field, rich texture and steam, appetizing, no text, no lettering, no logos, no watermark",
+    "caption": "橫式 EDM 底圖（FB 貼文）",
+    "alt": "橫式餐桌全景，右側留白放文字"
+  }
+]

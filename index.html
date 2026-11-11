@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋瑩姐的金門私廚 × AI 餐桌｜12/5（六）KR 養生廚房</title>
+<meta name="description" content="12/5（六）11:30–14:30，台南 KR 養生廚房。道地金門人秋瑩姐掌廚：金門廣東粥、金酒咖啡、戰地炒泡麵；餐前餐後茶席，邊吃邊聊手機 AI、音樂與藝術。每位 1,000 元，限 20 位。">
+<meta property="og:title" content="秋瑩姐的金門私廚 × AI 餐桌｜12/5（六）">
+<meta property="og:description" content="一桌金門味，配一場手機 AI 聊天。享受美食・學習 AI・品茶・音樂藝術，限 20 位。">
+<meta property="og:image" content="images/ph-IMG-021.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16110e; --ink-2:#231b16; --ink-line:#3a2f27;
+  --paper:#f4ead8; --paper-2:#eadcc3; --paper-line:#d3c1a1;
+  --text:#2a211b; --muted:#6a5a4c; --cream:#f4ead8; --cream-muted:#cdbda5;
+  --red:#b3322a; --red-deep:#8e241e; --amber:#d39b45;
+  --serif:"Noto Serif TC","Noto Serif CJK TC","Songti TC",serif;
+  --sans:"Noto Sans TC","Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --wrap:1180px; --r:6px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;font-family:var(--sans);font-size:22px;line-height:1.75;color:var(--text);background:var(--paper);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);margin:0;line-height:1.25;letter-spacing:.01em}
+p{margin:0 0 .9em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--sans);font-weight:700;font-size:20px;letter-spacing:.18em;color:var(--red)}
+.dark .eyebrow{color:var(--amber)}
+.sec{padding:120px 0}
+.sec-head{max-width:760px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(36px,4.6vw,58px);font-weight:900;margin:.35em 0 .4em}
+.sec-head p{color:var(--muted);font-size:22px}
+.dark{background:var(--ink);color:var(--cream)}
+.dark .sec-head p,.dark .muted{color:var(--cream-muted)}
+.grain{position:relative;isolation:isolate}
+.grain::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:56px;padding:12px 30px;border-radius:999px;font:700 21px/1.2 var(--sans);text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .15s var(--ease),background .15s,color .15s}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-deep)}
+.btn-line{border-color:currentColor;background:transparent;color:inherit}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+
+/* ===== top bar ===== */
+.top{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(22,17,14,.92);backdrop-filter:blur(10px);color:var(--cream);border-bottom:1px solid var(--ink-line)}
+.top .wrap{display:flex;align-items:center;gap:24px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:900 22px/1.2 var(--serif);white-space:nowrap}
+.seal{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:6px;background:var(--red);color:#fff;font:900 20px/1 var(--serif);transform:rotate(-4deg)}
+.nav{display:flex;gap:22px;margin-left:auto}
+.nav a{font-size:20px;text-decoration:none;color:var(--cream-muted);white-space:nowrap}
+.nav a:hover{color:var(--cream)}
+.top .btn{min-height:48px;padding:8px 22px;font-size:20px}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--ink-line);color:var(--cream);border-radius:8px;min-height:48px;padding:6px 14px;font:700 20px var(--sans);cursor:pointer}
+.mnav{display:none}
+@media (max-width:1100px){
+  .nav,.top .btn-red{display:none}
+  .burger{display:block}
+  .mnav{position:fixed;top:76px;left:0;right:0;z-index:49;background:var(--ink);border-bottom:1px solid var(--ink-line);padding:12px 28px 28px;flex-direction:column;gap:4px}
+  .mnav.open{display:flex}
+  .mnav a{color:var(--cream);text-decoration:none;font-size:22px;padding:12px 0;border-bottom:1px solid var(--ink-line)}
+  .mnav .btn{margin-top:18px;border-bottom:0}
+}
+
+/* ===== hero ===== */
+.hero{padding:150px 0 90px;overflow:clip}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.hero h1 span{white-space:nowrap}
+.hero h1{font-size:clamp(44px,5.2vw,78px);font-weight:900;line-height:1.12;margin:22px 0 26px;letter-spacing:-.005em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero .lead{font-size:23px;color:var(--cream-muted);max-width:30em}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin:34px 0 30px;border-top:1px solid var(--ink-line)}
+.facts div{padding:16px 12px 16px 0;border-bottom:1px solid var(--ink-line)}
+.facts dt{font-size:20px;color:var(--cream-muted);letter-spacing:.1em}
+.facts dd{margin:0;font:700 24px/1.4 var(--serif);color:var(--cream)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px}
+.hero-art{position:relative}
+.hero-art .frame{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.hero-art::after{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid #6b5641;border-radius:var(--r);z-index:-1}
+.stamp{position:absolute;right:-14px;bottom:-26px;width:150px;height:150px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;text-align:center;font:900 24px/1.25 var(--serif);transform:rotate(-10deg);box-shadow:0 12px 30px rgba(0,0,0,.4);border:3px double rgba(255,255,255,.55)}
+.count{margin-top:34px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.count .lbl{font-size:20px;color:var(--cream-muted)}
+.cd{display:flex;gap:10px}
+.cd span{min-width:78px;padding:8px 10px;border:1px solid var(--ink-line);border-radius:8px;text-align:center;font:900 32px/1.1 var(--serif);color:var(--cream);background:var(--ink-2)}
+.cd small{display:block;font:500 20px/1.3 var(--sans);color:var(--cream-muted)}
+.cd-msg{font:700 24px var(--serif);color:var(--amber)}
+
+/* ===== roller stats ===== */
+.stats{background:var(--red);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:34px 10px;text-align:center;border-left:1px solid rgba(255,255,255,.25)}
+.stat:first-child{border-left:0}
+.roll{display:inline-flex;font:900 clamp(44px,5vw,64px)/1 var(--serif);height:1em;overflow:hidden;vertical-align:bottom}
+.roll .col{display:flex;flex-direction:column;transition:transform 1.6s var(--ease)}
+.roll .col i{font-style:normal;height:1em;line-height:1}
+.roll .sep{height:1em;line-height:1}
+.stat .unit{font:700 24px var(--serif);margin-left:4px}
+.stat p{margin:10px 0 0;font-size:20px;opacity:.92}
+
+/* ===== invitation / menu ===== */
+.invite{background:var(--paper)}
+.menu-card{position:relative;background:#fbf5ea;border:1px solid var(--paper-line);border-radius:4px;padding:72px 64px;box-shadow:0 2px 0 #e4d5ba,0 24px 60px rgba(70,45,20,.12)}
+.menu-card::before{content:"";position:absolute;inset:14px;border:1px solid var(--paper-line);pointer-events:none}
+.menu-top{text-align:center;margin-bottom:56px}
+.menu-top h2{font-size:clamp(38px,4.8vw,60px);font-weight:900;margin:.3em 0}
+.menu-top p{color:var(--muted);max-width:36em;margin:0 auto}
+.courses{display:grid;grid-template-columns:repeat(2,1fr);gap:56px 56px}
+.course{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start}
+.course .num{font:900 64px/1 var(--serif);color:var(--red);writing-mode:vertical-rl;letter-spacing:.05em}
+.course figure{margin:0 0 18px;border-radius:4px;overflow:hidden}
+.course h3{font-size:32px;font-weight:900;margin-bottom:8px}
+.course .en{font-size:20px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+.course p{color:var(--muted);margin-top:8px}
+
+/* ===== signature three ===== */
+.sig-list{display:flex;flex-direction:column;gap:110px}
+.sig{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+.sig:nth-child(even){grid-template-columns:1fr 1.15fr}
+.sig:nth-child(even) .sig-img{order:2}
+.sig-img{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 26px 70px rgba(0,0,0,.45)}
+.sig-no{font:900 120px/1 var(--serif);color:transparent;-webkit-text-stroke:1.5px #6b5641;display:block;margin-bottom:6px}
+.sig h3{font-size:clamp(36px,4vw,52px);font-weight:900;margin-bottom:18px}
+.sig .tag{display:inline-block;font-size:20px;padding:4px 14px;border:1px solid var(--amber);color:var(--amber);border-radius:999px;margin:0 8px 10px 0}
+.sig p{color:var(--cream-muted)}
+.note{font-size:20px;color:var(--cream-muted);border-left:2px solid var(--red);padding-left:14px;margin-top:14px}
+
+/* ===== chef ===== */
+.chef{background:var(--paper-2)}
+.chef-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}
+.chef-photo{position:relative}
+.chef-photo .frame{border-radius:var(--r);overflow:hidden;box-shadow:0 26px 60px rgba(70,45,20,.25)}
+.chef-photo .vert{position:absolute;top:30px;left:-62px;writing-mode:vertical-rl;font:900 34px/1 var(--serif);letter-spacing:.3em;color:var(--red)}
+.chef h2{font-size:clamp(44px,5.6vw,78px);font-weight:900;margin:.25em 0 .1em}
+.chef .role{font:700 24px var(--serif);color:var(--muted);margin-bottom:30px}
+.chef blockquote{margin:30px 0;padding:26px 30px;background:#fbf5ea;border-radius:4px;font:700 26px/1.6 var(--serif);color:var(--text)}
+.chef-pts{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.chef-pts li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:baseline}
+.chef-pts b{font:900 26px var(--serif);color:var(--red)}
+
+/* ===== marquee ===== */
+.marq{background:var(--ink);color:var(--cream);border-block:1px solid var(--ink-line);overflow:hidden;padding:22px 0}
+.marq-track{display:flex;width:max-content;animation:marq 48s linear infinite}
+.marq:hover .marq-track{animation-play-state:paused}
+.marq span{font:900 32px/1 var(--serif);padding:0 34px;white-space:nowrap;display:flex;align-items:center;gap:34px}
+.marq span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--red)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* ===== atlas ===== */
+.atlas-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:28px 22px}
+.spec{background:#fbf5ea;border:1px solid var(--paper-line);border-radius:4px;padding:12px 12px 18px}
+.spec figure{margin:0 0 14px;overflow:hidden;border-radius:2px}
+.spec .no{font:700 20px var(--sans);color:var(--red);letter-spacing:.1em}
+.spec h3{font-size:24px;font-weight:900;margin:2px 0 6px}
+.spec p{font-size:20px;line-height:1.6;color:var(--muted);margin:0}
+.atlas-note{margin-top:36px;font-size:20px;color:var(--muted)}
+
+/* ===== AI ===== */
+.ai-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink-line)}
+.ai-item{padding:34px 26px 34px 0;border-right:1px solid var(--ink-line)}
+.ai-item+.ai-item{padding-left:26px}
+.ai-item:last-child{border-right:0}
+.ai-item .k{font:900 54px/1 var(--serif);color:var(--amber)}
+.ai-item h3{font-size:28px;font-weight:900;margin:14px 0 10px}
+.ai-item p{color:var(--cream-muted);font-size:21px}
+.three-free{margin-top:44px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.three-free b{font:900 24px var(--serif);margin-right:6px}
+.three-free span{padding:6px 18px;border:1px solid var(--ink-line);border-radius:999px;font-size:20px}
+
+/* ===== schedule ===== */
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:150px;top:8px;bottom:8px;width:2px;background:var(--paper-line)}
+.tl li{display:grid;grid-template-columns:150px 1fr;gap:44px;padding:0 0 42px;position:relative}
+.tl li::after{content:"";position:absolute;left:144px;top:12px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.tl time{font:900 30px/1.2 var(--serif);color:var(--red)}
+.tl h3{font-size:28px;font-weight:900;margin-bottom:6px}
+.tl p{color:var(--muted);margin:0}
+.tl .pill{display:inline-block;font-size:20px;background:var(--paper-2);border-radius:999px;padding:2px 14px;margin-top:8px}
+
+/* ===== coach ===== */
+.coach-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px;align-items:center}
+.coach-grid .frame{border-radius:var(--r);overflow:hidden}
+.coach-nums{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:28px 0;border-block:1px solid var(--ink-line)}
+.coach-nums div{padding:18px 10px 18px 0}
+.coach-nums b{display:block;font:900 40px/1.1 var(--serif);color:var(--amber)}
+.coach-nums span{font-size:20px;color:var(--cream-muted)}
+
+/* ===== price ===== */
+.price{background:var(--paper)}
+.ticket{display:grid;grid-template-columns:1.1fr .9fr;background:#fbf5ea;border:1px solid var(--paper-line);border-radius:10px;overflow:hidden;box-shadow:0 24px 60px rgba(70,45,20,.12)}
+.ticket-l{padding:56px}
+.ticket-r{padding:56px;background:var(--red);color:#fff;position:relative}
+.ticket-r::before{content:"";position:absolute;left:-1px;top:20px;bottom:20px;border-left:3px dashed #fbf5ea}
+.ticket .big{font:900 clamp(64px,8vw,104px)/1 var(--serif)}
+.ticket .big small{font-size:28px;margin-left:6px}
+.ticket ul{margin:20px 0 0;padding-left:1.1em}
+.ticket li{margin-bottom:8px}
+.pay{margin-top:26px;padding:22px 24px;border-radius:8px;background:rgba(0,0,0,.16)}
+.pay h3{font-size:26px;margin-bottom:10px}
+.pay ol{margin:0;padding-left:1.2em}
+
+/* ===== place ===== */
+.place-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.place dl{margin:0}
+.place dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--ink-line)}
+.place dt{color:var(--cream-muted)}
+.place dd{margin:0;font-weight:500}
+.mapbox{border-radius:var(--r);overflow:hidden;border:1px solid var(--ink-line);min-height:380px;background:var(--ink-2)}
+.mapbox iframe{width:100%;height:100%;min-height:380px;border:0;display:block;filter:grayscale(.3) contrast(.95)}
+
+/* ===== faq ===== */
+.faq details{border-bottom:1px solid var(--paper-line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding:20px 0;font:700 25px/1.5 var(--serif)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--red);font-weight:900}
+.faq details[open] summary::after{content:"－"}
+.faq details p{color:var(--muted);padding:0 0 18px}
+
+/* ===== share ===== */
+.share-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:start}
+.edm{display:grid;grid-template-columns:.62fr 1fr;gap:16px;align-items:end}
+.edm figure{margin:0;border-radius:4px;overflow:hidden;border:1px solid var(--ink-line)}
+.edm figcaption{font-size:20px;color:var(--cream-muted);padding:10px 4px 0}
+.copybox{background:var(--ink-2);border:1px solid var(--ink-line);border-radius:8px;padding:24px;font-size:21px;color:var(--cream);white-space:pre-wrap}
+.share-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.toast{font-size:20px;color:var(--amber);min-height:1.6em;margin-top:10px}
+
+/* ===== form ===== */
+.signup{background:var(--paper-2)}
+.form-wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px}
+.form-card{background:#fbf5ea;border:1px solid var(--paper-line);border-radius:10px;padding:44px}
+.field{margin-bottom:22px}
+.field label{display:block;font-weight:700;margin-bottom:8px;font-size:21px}
+.field label .req{color:var(--red)}
+.field input,.field select,.field textarea{width:100%;font:400 21px/1.5 var(--sans);padding:14px 16px;border:1px solid #bfae8e;border-radius:6px;background:#fff;color:var(--text);min-height:56px}
+.field textarea{min-height:120px;resize:vertical}
+.field .hint{font-size:20px;color:var(--muted);margin-top:6px}
+.field .err{font-size:20px;color:var(--red);margin-top:6px;display:none}
+.field.bad input,.field.bad select{border-color:var(--red);box-shadow:0 0 0 2px rgba(179,50,42,.15)}
+.field.bad .err{display:block}
+.checks{display:flex;flex-wrap:wrap;gap:10px 22px}
+.checks label{font-weight:400;display:flex;gap:8px;align-items:center;margin:0}
+.checks input{width:24px;height:24px;min-height:0}
+.form-card .btn{width:100%;margin-top:8px}
+.success{display:none;text-align:center;padding:20px 0}
+.success.show{display:block}
+.success h3{font-size:38px;font-weight:900;color:var(--red);margin-bottom:12px}
+.success ol{text-align:left;max-width:30em;margin:16px auto}
+.side-info h2{font-size:clamp(38px,4.6vw,58px);font-weight:900;margin:.3em 0 .4em}
+.side-info .tel{display:inline-block;margin-top:16px;font:900 34px var(--serif);color:var(--red);text-decoration:none}
+
+/* ===== footer ===== */
+footer{background:var(--ink);color:var(--cream-muted);padding:60px 0 48px;font-size:20px}
+footer .links{display:flex;flex-wrap:wrap;gap:12px 30px;margin:18px 0}
+footer a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
+.mobile-cta{display:none}
+
+/* ===== responsive ===== */
+@media (max-width:1000px){
+  .hero-grid,.sig,.sig:nth-child(even),.chef-grid,.coach-grid,.ticket,.place-grid,.share-grid,.form-wrap{grid-template-columns:1fr}
+  .sig:nth-child(even) .sig-img{order:0}
+  .courses{grid-template-columns:1fr}
+  .atlas-grid{grid-template-columns:repeat(2,1fr)}
+  .ai-grid{grid-template-columns:1fr 1fr}
+  .ai-item{border-right:0;border-bottom:1px solid var(--ink-line);padding:28px 18px 28px 0!important}
+  .chef-photo .vert{display:none}
+  .chef-grid{gap:44px}
+}
+@media (max-width:640px){
+  body{font-size:21px}
+  .wrap{padding:0 20px}
+  .sec{padding:84px 0}
+  .hero{padding:118px 0 70px}
+  .brand .t2{display:none}
+  .facts{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+  .stat:nth-child(3){border-left:0}
+  .stat{border-top:1px solid rgba(255,255,255,.25)}
+  .menu-card{padding:44px 22px}
+  .menu-card::before{inset:8px}
+  .course{grid-template-columns:1fr}
+  .course .num{writing-mode:horizontal-tb;font-size:44px}
+  .atlas-grid{grid-template-columns:1fr}
+  .ai-grid{grid-template-columns:1fr}
+  .tl::before{left:8px}
+  .tl li{grid-template-columns:1fr;gap:4px;padding-left:40px}
+  .tl li::after{left:2px}
+  .ticket-l,.ticket-r{padding:34px 24px}
+  .ticket-r::before{display:none}
+  .coach-nums{grid-template-columns:1fr 1fr}
+  .edm{grid-template-columns:1fr}
+  .form-card{padding:28px 20px}
+  .place dl div{grid-template-columns:1fr;gap:2px}
+  .stamp{width:118px;height:118px;font-size:20px;right:-6px}
+  .sig-no{font-size:84px}
+  .cd span{min-width:64px;font-size:28px}
+  .mobile-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40}
+  .mobile-cta .btn{width:100%;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  footer{padding-bottom:110px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marq-track{animation:none}
+  .roll .col{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top" role="banner">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="回到頁首"><span class="seal" aria-hidden="true">金</span><span>金門私廚<span class="t2"> × AI 餐桌</span></span></a>
+    <nav class="nav" aria-label="主要導覽">
+      <a href="#invite">四大主題</a>
+      <a href="#signature">老闆娘三絕</a>
+      <a href="#chef">主廚秋瑩姐</a>
+      <a href="#schedule">當天流程</a>
+      <a href="#price">費用</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <a class="btn btn-red" href="#signup">立即報名</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mnav">☰ 選單</button>
+  </div>
+</header>
+<nav class="mnav" id="mnav" aria-label="手機選單">
+  <a href="#invite">四大主題</a>
+  <a href="#signature">老闆娘三絕</a>
+  <a href="#chef">主廚秋瑩姐</a>
+  <a href="#kinmen">金門物產誌</a>
+  <a href="#schedule">當天流程</a>
+  <a href="#price">費用與名額</a>
+  <a href="#place">地點交通</a>
+  <a href="#faq">常見問題</a>
+  <a class="btn btn-red" href="#signup">立即報名</a>
+</nav>
+
+<main id="top">
+<!-- ===== HERO ===== -->
+<section class="hero dark grain" aria-labelledby="h-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">12.05 SAT ・ KR 養生廚房私廚餐敘 ・ 限 20 席</p>
+      <h1 id="h-hero"><span>一桌<em>金門味</em>，</span><br><span>配一場手機 AI。</span></h1>
+      <p class="lead">道地金門人秋瑩姐親自掌廚。吃一碗熬到看不見米粒的廣東粥、喝一杯高粱香的金酒咖啡、嚐一盤戰地炒泡麵——餐前餐後有茶席，邊吃邊聊 AI、音樂與藝術。</p>
+      <dl class="facts">
+        <div><dt>日期</dt><dd>12/5（六）</dd></div>
+        <div><dt>時間</dt><dd>11:30–14:30（共 3 小時）</dd></div>
+        <div><dt>地點</dt><dd>台南 KR 養生廚房</dd></div>
+        <div><dt>費用</dt><dd>每位 1,000 元・限 20 位</dd></div>
+      </dl>
+      <div class="cta-row">
+        <a class="btn btn-red" href="#signup">立即報名，留一個座位</a>
+        <a class="btn btn-line" href="#invite">先看今天吃什麼</a>
+      </div>
+      <div class="count" aria-live="polite">
+        <span class="lbl" id="cd-lbl">距離開席還有</span>
+        <div class="cd" id="cd">
+          <span><b id="cd-d">--</b><small>天</small></span>
+          <span><b id="cd-h">--</b><small>時</small></span>
+          <span><b id="cd-m">--</b><small>分</small></span>
+          <span><b id="cd-s">--</b><small>秒</small></span>
+        </div>
+        <span class="cd-msg" id="cd-msg" hidden></span>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame">
+        <img data-slot="IMG-001" src="images/ph-IMG-001.webp" width="1000" height="563" alt="木桌上擺滿金門家常菜：廣東粥、炒泡麵、石蚵、嗆蟹、貢糖與茶，旁邊放著一支手機">
+      </div>
+      <div class="stamp" aria-hidden="true">秋瑩姐<br>金門私廚</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== STATS (roller digits) ===== -->
+<section class="stats" aria-label="活動重點數字">
+  <div class="wrap">
+    <div class="stat"><span class="roll" data-roll="4" aria-label="4"></span><span class="unit">大主題</span><p>美食・AI・品茶・藝術</p></div>
+    <div class="stat"><span class="roll" data-roll="3" aria-label="3"></span><span class="unit">小時</span><p>11:30 開席，14:30 散場</p></div>
+    <div class="stat"><span class="roll" data-roll="20" aria-label="20"></span><span class="unit">席</span><p>私廚小桌，額滿為止</p></div>
+    <div class="stat"><span class="roll" data-roll="1,000" aria-label="1,000"></span><span class="unit">元</span><p>每位費用，匯款報名</p></div>
+  </div>
+</section>
+
+<!-- ===== INVITATION / 4 THEMES ===== -->
+<section class="sec invite" id="invite" aria-labelledby="h-invite">
+  <div class="wrap">
+    <div class="menu-card">
+      <div class="menu-top">
+        <p class="eyebrow">今日餐單 ・ FOUR COURSES</p>
+        <h2 id="h-invite">一張桌子，四道主題。</h2>
+        <p>這不是一堂課，也不只是一頓飯。二十個人圍著同一張桌子，吃家鄉菜、喝好茶、聊 AI、談音樂與藝術——三個小時，四種收穫。</p>
+      </div>
+      <div class="courses">
+        <article class="course">
+          <span class="num" aria-hidden="true">壹</span>
+          <div>
+            <figure><img data-slot="IMG-002" src="images/ph-IMG-002.webp" width="1000" height="750" loading="lazy" alt="主廚雙手端上一鍋熱騰騰的料理"></figure>
+            <span class="en">Course 01 ・ Kinmen Table</span>
+            <h3>享受美食</h3>
+            <p>道地金門人秋瑩姐掌廚，從廣東粥、金酒咖啡到戰地炒泡麵，把金門的家常味一道道端上桌。</p>
+          </div>
+        </article>
+        <article class="course">
+          <span class="num" aria-hidden="true">貳</span>
+          <div>
+            <figure><img data-slot="IMG-003" src="images/ph-IMG-003.webp" width="1000" height="750" loading="lazy" alt="餐桌旁，幾位朋友拿著手機一起看螢幕上的作品"></figure>
+            <span class="en">Course 02 ・ AI on Your Phone</span>
+            <h3>學習 AI</h3>
+            <p>邊吃邊聊：只用一支手機，就能做網頁、創作音樂、做圖片、做影片。聽得懂，回家就用得上。</p>
+          </div>
+        </article>
+        <article class="course">
+          <span class="num" aria-hidden="true">參</span>
+          <div>
+            <figure><img data-slot="IMG-004" src="images/ph-IMG-004.webp" width="1000" height="750" loading="lazy" alt="木桌上的茶席：紫砂壺、白瓷杯、茶荷與一枝小花"></figure>
+            <span class="en">Course 03 ・ Tea Ceremony</span>
+            <h3>品茶</h3>
+            <p>用餐前、用餐後各一場茶席。從怎麼泡、怎麼聞、怎麼喝開始，慢下來，讓一杯茶把話題接起來。</p>
+          </div>
+        </article>
+        <article class="course">
+          <span class="num" aria-hidden="true">肆</span>
+          <div>
+            <figure><img data-slot="IMG-005" src="images/ph-IMG-005.webp" width="1000" height="750" loading="lazy" alt="餐廳一角：小提琴、素描本與手機上的音樂波形"></figure>
+            <span class="en">Course 04 ・ Music &amp; Art</span>
+            <h3>音樂藝術賞析與創作</h3>
+            <p>聊一首曲子為什麼動人、一幅畫怎麼看，再試著用 AI 自己創作一段——欣賞與動手，同一張桌上完成。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIGNATURE THREE ===== -->
+<section class="sec dark grain" id="signature" aria-labelledby="h-sig">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">老闆娘三絕 ・ HOUSE SPECIALS</p>
+      <h2 id="h-sig">在台南，吃得到的<br>正宗金門味。</h2>
+      <p>熟客都知道，秋瑩姐有三樣拿手絕活。這一場，三樣都為你準備。</p>
+    </div>
+    <div class="sig-list">
+      <article class="sig">
+        <div class="sig-img"><img data-slot="IMG-007" src="images/ph-IMG-007.webp" width="1000" height="750" loading="lazy" alt="綿密米湯的廣東粥，配肉丸、豬肝、魚片與蔥花"></div>
+        <div>
+          <span class="sig-no" aria-hidden="true">01</span>
+          <h3>金門廣東粥</h3>
+          <span class="tag">金門經典早餐</span><span class="tag">熬到看不見米粒</span>
+          <p>金門人的一天，從一碗廣東粥開始。米熬到化開、看不到完整的米粒，只剩一鍋綿密滑順的米湯，再放進肉丸、豬肝、魚片。舀一匙，配一口有嚼勁的金門油條，就是家的味道。</p>
+        </div>
+      </article>
+      <article class="sig">
+        <div class="sig-img"><img data-slot="IMG-008" src="images/ph-IMG-008.webp" width="1000" height="750" loading="lazy" alt="玻璃杯中的咖啡，旁邊一小杯金門高粱酒"></div>
+        <div>
+          <span class="sig-no" aria-hidden="true">02</span>
+          <h3>金酒咖啡</h3>
+          <span class="tag">高粱酒 × 咖啡</span><span class="tag">大人味</span>
+          <p>把金門高粱酒和咖啡放在一起。第一口是咖啡的焙香，接著是高粱的醇厚酒香在喉頭散開——一杯只有金門人想得出來的組合，也是 KR 養生廚房的招牌特色。</p>
+          <p class="note">金酒咖啡含酒精，未滿 18 歲與當天要開車的朋友請勿飲用，報名時可勾選「不喝酒」。</p>
+        </div>
+      </article>
+      <article class="sig">
+        <div class="sig-img"><img data-slot="IMG-009" src="images/ph-IMG-009.webp" width="1000" height="750" loading="lazy" alt="鐵盤上的炒泡麵，配高麗菜、荷包蛋與辣椒"></div>
+        <div>
+          <span class="sig-no" aria-hidden="true">03</span>
+          <h3>戰地金門炒泡麵</h3>
+          <span class="tag">正宗金門炒泡麵</span><span class="tag">戰地記憶</span>
+          <p>在金門當過兵、去過金門的人，幾乎都忘不了這一味。大火快炒的泡麵帶著鍋氣，配上高麗菜、肉片、一顆煎得邊緣酥脆的荷包蛋——簡單，卻是很多人心裡的金門第一名。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CHEF ===== -->
+<section class="sec chef" id="chef" aria-labelledby="h-chef">
+  <div class="wrap chef-grid">
+    <div class="chef-photo">
+      <span class="vert" aria-hidden="true">金門的女兒</span>
+      <div class="frame"><img data-slot="IMG-006" src="images/ph-IMG-006.webp" width="800" height="1000" loading="lazy" alt="KR 養生廚房主廚秋瑩姐，穿白色廚師服，笑容溫暖"></div>
+    </div>
+    <div>
+      <p class="eyebrow">今日主廚 ・ THE CHEF</p>
+      <h2 id="h-chef">秋瑩姐</h2>
+      <p class="role">KR 養生廚房 老闆娘・主廚</p>
+      <p>秋瑩姐是道道地地的金門人，也是一位手藝了得的廚師。她把在金門長大的味道，一路帶到了台南的 KR 養生廚房。</p>
+      <p>她做的菜不花俏，講究的是火候與耐心：一鍋粥要守在爐邊慢慢熬，一盤炒泡麵要靠大火翻出鍋氣。吃過的人常說，那是一種「回家」的感覺。</p>
+      <blockquote>這一場，二十個位子，<br>她會一道一道親手端給你。</blockquote>
+      <ul class="chef-pts">
+        <li><b>一</b><span>土生土長的金門人，最懂家鄉的味道</span></li>
+        <li><b>二</b><span>KR 養生廚房主廚，拿手菜是廣東粥、金酒咖啡、戰地炒泡麵</span></li>
+        <li><b>三</b><span>當天親自掌廚，用餐時也會跟大家聊聊金門的飲食故事</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MARQUEE ===== -->
+<div class="marq" aria-hidden="true">
+  <div class="marq-track">
+    <span>石蚵</span><span>高粱嗆蟹</span><span>海菜</span><span>廣東粥</span><span>金門油條</span><span>蚵嗲</span><span>酒糟牛肉麵</span><span>金門高粱酒</span><span>貢糖</span><span>牛肉乾</span><span>手工麵線</span><span>金酒咖啡</span><span>戰地炒泡麵</span>
+    <span>石蚵</span><span>高粱嗆蟹</span><span>海菜</span><span>廣東粥</span><span>金門油條</span><span>蚵嗲</span><span>酒糟牛肉麵</span><span>金門高粱酒</span><span>貢糖</span><span>牛肉乾</span><span>手工麵線</span><span>金酒咖啡</span><span>戰地炒泡麵</span>
+  </div>
+</div>
+
+<!-- ===== KINMEN ATLAS ===== -->
+<section class="sec" id="kinmen" aria-labelledby="h-atlas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">金門物產誌 ・ ISLAND PANTRY</p>
+      <h2 id="h-atlas">秋瑩姐的家鄉，<br>藏著這些好味道。</h2>
+      <p>花崗岩、潮間帶、旱地高粱與海風——金門的土地養出了這些特產。來之前先認識它們，當天聽秋瑩姐聊起來會更有味道。</p>
+    </div>
+    <div class="atlas-grid">
+      <article class="spec"><figure><img data-slot="IMG-010" src="images/ph-IMG-010.webp" width="1000" height="1000" loading="lazy" alt="一盤小而飽滿的金門石蚵與蚵仔煎"></figure><span class="no">No.01 海味</span><h3>石蚵（海蚵）</h3><p>傳統花崗岩石柱在潮間帶養殖，體型小但肉質飽滿、鮮甜無腥味。蚵仔煎、酥炸石蚵、蚵仔麵線都好吃。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-011" src="images/ph-IMG-011.webp" width="1000" height="1000" loading="lazy" alt="以高粱酒醃製的嗆蟹，配辣椒與蒜頭"></figure><span class="no">No.02 海味</span><h3>金門高粱嗆蟹</h3><p>新鮮螃蟹以高粱酒、辣椒、蒜頭、醬油醃製入味，酒香四溢、肉質滑嫩，是生食級的「大人味」。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-012" src="images/ph-IMG-012.webp" width="1000" height="1000" loading="lazy" alt="一碗海菜蛋花湯與涼拌海菜"></figure><span class="no">No.03 海味</span><h3>海菜</h3><p>金門沿海的海菜口感爽脆，煮成海菜蛋花湯、涼拌或炒蛋都清爽。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-013" src="images/ph-IMG-013.webp" width="1000" height="1000" loading="lazy" alt="短胖有嚼勁的金門油條"></figure><span class="no">No.04 小吃</span><h3>金門油條</h3><p>不像台灣常見的酥脆油條，金門油條短、胖、有嚼勁，吃起來更像麵包。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-014" src="images/ph-IMG-014.webp" width="1000" height="1000" loading="lazy" alt="外皮酥脆、內餡飽滿的蚵嗲"></figure><span class="no">No.05 小吃</span><h3>蚵嗲</h3><p>野生石蚵包進麵糊炸得金黃，外皮酥脆、餡料飽滿，是金門人的國民點心。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-015" src="images/ph-IMG-015.webp" width="1000" height="1000" loading="lazy" alt="現沖溫體牛肉麵"></figure><span class="no">No.06 小吃</span><h3>酒糟牛肉／牛肉麵</h3><p>以金門酒糟飼養的牛隻，肉質鮮甜、腥味低，最適合現沖溫體牛肉麵與火鍋。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-016" src="images/ph-IMG-016.webp" width="1000" height="1000" loading="lazy" alt="一杯金門高粱酒與成串的紅高粱"></figure><span class="no">No.07 伴手禮</span><h3>金門高粱酒</h3><p>在地旱地高粱與寶月神泉古法釀製，是台灣白酒的代表。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-017" src="images/ph-IMG-017.webp" width="1000" height="1000" loading="lazy" alt="原味、黑芝麻、豬腳與竹葉等各式貢糖"></figure><span class="no">No.08 伴手禮</span><h3>貢糖</h3><p>歷史悠久的花生糖點心，有原味、黑芝麻、外皮 Q 彈的豬腳貢糖與竹葉貢糖。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-018" src="images/ph-IMG-018.webp" width="1000" height="1000" loading="lazy" alt="油亮濕潤的牛肉乾與牛肉角"></figure><span class="no">No.09 伴手禮</span><h3>牛肉乾與牛肉角</h3><p>用高粱酒或漢方醬汁醃製烘烤，口感濕潤、越嚼越香。</p></article>
+      <article class="spec"><figure><img data-slot="IMG-019" src="images/ph-IMG-019.webp" width="1000" height="1000" loading="lazy" alt="掛在竹竿上日曬的手工麵線"></figure><span class="no">No.10 伴手禮</span><h3>金門手工麵線</h3><p>純手工製作、不加鹽、天然日曬，煮起來 Q 彈不軟爛。</p></article>
+    </div>
+    <p class="atlas-note">※ 以上為金門代表物產介紹；當天實際菜色以秋瑩姐依季節與備料安排為準。</p>
+  </div>
+</section>
+
+<!-- ===== AI ===== -->
+<section class="sec dark grain" id="ai" aria-labelledby="h-ai">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">餐桌上的 AI ・ ON YOUR PHONE</p>
+      <h2 id="h-ai">放下筷子，<br>拿起手機就能做。</h2>
+      <p>不用電腦、不用寫程式。大樹教練用大家聽得懂的話，示範 AI 能幫你做的四件事。</p>
+    </div>
+    <div class="ai-grid">
+      <div class="ai-item"><span class="k">01</span><h3>手機做網頁</h3><p>說一句話，生出一個能傳給朋友的網頁：你的店、你的活動、你的名片。</p></div>
+      <div class="ai-item"><span class="k">02</span><h3>創作音樂</h3><p>把今天的心情寫成一句話，AI 幫你譜曲、編曲、連唱都唱好。</p></div>
+      <div class="ai-item"><span class="k">03</span><h3>做圖片</h3><p>想得到就畫得出來：海報、貼文配圖、菜單照，一句話描述就有。</p></div>
+      <div class="ai-item"><span class="k">04</span><h3>做影片</h3><p>讓照片動起來、做一支短影片，記錄這頓飯，也宣傳你的生意。</p></div>
+    </div>
+    <div class="three-free"><b>三免：</b><span>免電腦</span><span>免寫程式</span><span>免技術背景</span></div>
+  </div>
+</section>
+
+<!-- ===== SCHEDULE ===== -->
+<section class="sec" id="schedule" aria-labelledby="h-tl">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">當天流程 ・ 12/5（六）</p>
+      <h2 id="h-tl">三個小時，<br>一道一道慢慢來。</h2>
+      <p>11:30 入席，14:30 散場。吃飯、喝茶、聊 AI、談藝術，交織在同一個中午。</p>
+    </div>
+    <ol class="tl">
+      <li><time>11:30</time><div><h3>入席・餐前茶席</h3><p>一杯迎賓茶，從怎麼泡、怎麼聞開始，認識今天同桌的朋友。</p></div></li>
+      <li><time>11:50</time><div><h3>開場：大樹教練 × 秋瑩姐</h3><p>秋瑩姐介紹今天的金門菜單與家鄉故事。</p></div></li>
+      <li><time>12:00</time><div><h3>開飯！金門家常菜上桌</h3><p>廣東粥、戰地炒泡麵與金門好味道一道道上桌，邊吃邊聊 AI 怎麼用。</p><span class="pill">享受美食 × 學習 AI</span></div></li>
+      <li><time>13:00</time><div><h3>手機 AI 實作</h3><p>拿出手機，做網頁、做音樂、做圖片、做影片，現場帶著你做一次。</p></div></li>
+      <li><time>13:50</time><div><h3>餐後茶席・金酒咖啡・音樂藝術</h3><p>一杯茶或一杯金酒咖啡，聊音樂與藝術的賞析，也用 AI 試著創作。</p><span class="pill">品茶 × 音樂藝術</span></div></li>
+      <li><time>14:30</time><div><h3>散場・大合照</h3><p>帶著吃飽的胃、和手機裡自己做的作品回家。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== COACH ===== -->
+<section class="sec dark grain" id="coach" aria-labelledby="h-coach">
+  <div class="wrap coach-grid">
+    <div class="frame"><img src="images/coach.webp" width="660" height="880" loading="lazy" alt="大樹教練"></div>
+    <div>
+      <p class="eyebrow">AI 分享 ・ THE HOST</p>
+      <h2 id="h-coach" style="font-size:clamp(40px,5vw,64px);font-weight:900;margin:.3em 0 .2em">大樹教練</h2>
+      <p class="muted" style="font:700 26px/1.5 var(--serif)">用三歲小孩都聽得懂的話，講 AI。</p>
+      <div class="coach-nums">
+        <div><b>27</b><span>年教育訓練</span></div>
+        <div><b>6000+</b><span>場演講</span></div>
+        <div><b>10 萬+</b><span>人次</span></div>
+        <div><b>3</b><span>地：台・陸・東南亞</span></div>
+      </div>
+      <p class="muted">投入教育訓練工作超過二十七年，演講足跡遍及台灣、大陸及東南亞，是一位極受好評的專業講師。擅長激勵人心、凝聚共識，喜歡把生命的感動和美好與他人分享。</p>
+      <p class="muted">今年推出一系列 AI 主題，用人文與實用的角度帶大家走進 AI 的世界。「零基礎學 AI」系列已在 KR 養生廚房連辦多場，場場座無虛席。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICE ===== -->
+<section class="sec price" id="price" aria-labelledby="h-price">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">費用與名額 ・ ADMISSION</p>
+      <h2 id="h-price">一頓私廚、兩場茶席，<br>加一個下午的 AI。</h2>
+    </div>
+    <div class="ticket">
+      <div class="ticket-l">
+        <p class="eyebrow">每位費用</p>
+        <div class="big">1,000<small>元</small></div>
+        <ul>
+          <li>秋瑩姐金門私廚餐點</li>
+          <li>餐前、餐後兩場茶席</li>
+          <li>AI 分享與手機實作</li>
+          <li>音樂藝術賞析與創作</li>
+        </ul>
+        <p style="margin-top:20px;color:var(--muted)">名額上限 <b style="color:var(--red)">20 位</b>，以完成匯款的順序保留座位，額滿為止。</p>
+      </div>
+      <div class="ticket-r">
+        <div class="pay">
+          <h3>匯款報名，三步驟</h3>
+          <ol>
+            <li>填寫下方報名表</li>
+            <li>我們會以電話或 LINE 提供匯款帳號</li>
+            <li>匯款 1,000 元後，回報帳號後五碼，座位即保留</li>
+          </ol>
+        </div>
+        <p style="margin:22px 0 0">報名專線<br><a href="tel:0988585279" style="font:900 34px var(--serif);text-decoration:none">0988-585-279</a></p>
+        <a class="btn" href="#signup" style="background:#fbf5ea;color:var(--red);margin-top:20px">我要報名</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLACE ===== -->
+<section class="sec dark grain place" id="place" aria-labelledby="h-place">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">地點與交通 ・ VENUE</p>
+      <h2 id="h-place">KR 養生廚房，台南見。</h2>
+    </div>
+    <div class="place-grid">
+      <dl>
+        <div><dt>地點</dt><dd>KR 養生廚房</dd></div>
+        <div><dt>地址</dt><dd>台南市東區崇明十一街31巷5號</dd></div>
+        <div><dt>日期</dt><dd>2026 年 12 月 5 日（星期六）</dd></div>
+        <div><dt>時間</dt><dd>11:30–14:30（共 3 小時）</dd></div>
+        <div><dt>電話</dt><dd><a href="tel:0988585279">0988-585-279</a></dd></div>
+        <div><dt>地圖</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E6%98%8E%E5%8D%81%E4%B8%80%E8%A1%9731%E5%B7%B75%E8%99%9F" target="_blank" rel="noopener">在 Google 地圖開啟 →</a></dd></div>
+      </dl>
+      <div class="mapbox">
+        <iframe title="KR 養生廚房地圖" loading="lazy" src="https://www.google.com/maps?q=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E5%B4%87%E6%98%8E%E5%8D%81%E4%B8%80%E8%A1%9731%E5%B7%B75%E8%99%9F&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec faq" id="faq" aria-labelledby="h-faq">
+  <div class="wrap" style="max-width:900px">
+    <div class="sec-head">
+      <p class="eyebrow">常見問題 ・ FAQ</p>
+      <h2 id="h-faq">來之前，你可能想問。</h2>
+    </div>
+    <details><summary>我完全不懂 AI，也可以來嗎？</summary><p>當然可以。這一場是邊吃邊聊，大樹教練會用最白話的方式示範，只要會用手機傳訊息就跟得上。</p></details>
+    <details><summary>費用怎麼付？包含哪些內容？</summary><p>每位 1,000 元，以匯款為主。填完報名表後，我們會提供匯款帳號；匯款後回報帳號後五碼即完成報名。費用包含當天私廚餐點、餐前餐後茶席、AI 分享與音樂藝術單元。</p></details>
+    <details><summary>名額有多少？怎麼算報到成功？</summary><p>上限 20 位，以完成匯款的順序保留座位，額滿為止。</p></details>
+    <details><summary>我不喝酒／當天要開車，可以嗎？</summary><p>可以。金酒咖啡含有高粱酒，未滿 18 歲與要開車的朋友請勿飲用。報名時勾選「不喝酒」，我們會先跟主廚溝通。</p></details>
+    <details><summary>我不吃生食、海鮮過敏或吃素怎麼辦？</summary><p>高粱嗆蟹屬於生食級海鮮，石蚵等也是海鮮。請在報名表「飲食需求」寫清楚，我們會事先與秋瑩姐確認能否調整。</p></details>
+    <details><summary>需要帶什麼？</summary><p>一支充飽電的手機（Android、iPhone 都可以），記得自己的 Google 帳號密碼。想帶行動電源更好。</p></details>
+    <details><summary>報名後臨時不能來怎麼辦？</summary><p>請盡早撥打報名專線 0988-585-279 告知。私廚需要提前備料，也歡迎把名額轉讓給親友。</p></details>
+    <details><summary>可以帶家人朋友一起來嗎？</summary><p>歡迎！每一位入席者都需要一個座位，請在報名表填寫出席人數，費用以人數計算。</p></details>
+  </div>
+</section>
+
+<!-- ===== SHARE ===== -->
+<section class="sec dark grain" id="share" aria-labelledby="h-share">
+  <div class="wrap share-grid">
+    <div>
+      <p class="eyebrow">轉傳給好朋友 ・ SHARE</p>
+      <h2 id="h-share" style="font-size:clamp(36px,4.4vw,54px);font-weight:900;margin:.3em 0 .4em">好吃的，<br>要找好朋友一起。</h2>
+      <p class="muted">直式海報適合 LINE 與限動，橫式適合臉書貼文。複製下面的文字，直接貼給朋友就好。</p>
+      <div class="edm">
+        <figure><img data-slot="IMG-020" src="images/ph-IMG-020.webp" width="800" height="1000" loading="lazy" alt="直式活動海報"><figcaption>直式海報</figcaption></figure>
+        <figure><img data-slot="IMG-021" src="images/ph-IMG-021.webp" width="1000" height="563" loading="lazy" alt="橫式活動海報"><figcaption>橫式海報</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <div class="copybox" id="share-text">【秋瑩姐的金門私廚 × AI 餐桌】
+12/5（六）11:30–14:30・台南 KR 養生廚房
+
+道地金門人秋瑩姐掌廚：金門廣東粥、金酒咖啡、戰地炒泡麵
+餐前餐後有茶席，邊吃邊聊手機 AI——做網頁、做音樂、做圖片、做影片，還有音樂藝術賞析與創作。
+
+每位 1,000 元，限 20 位，匯款報名
+報名專線 0988-585-279</div>
+      <div class="share-btns">
+        <button class="btn btn-red" id="copy-btn" type="button">複製轉傳文字</button>
+        <button class="btn btn-line" id="share-btn" type="button">分享這一頁</button>
+        <a class="btn btn-line" id="line-btn" href="#" target="_blank" rel="noopener">傳到 LINE</a>
+      </div>
+      <p class="toast" id="toast" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIGNUP ===== -->
+<section class="sec signup" id="signup" aria-labelledby="h-signup">
+  <div class="wrap form-wrap">
+    <div class="side-info">
+      <p class="eyebrow">立即報名 ・ RESERVE</p>
+      <h2 id="h-signup">二十個位子，<br>留一個給你。</h2>
+      <p>12/5（六）11:30–14:30・KR 養生廚房・每位 1,000 元</p>
+      <p style="color:var(--muted)">填好送出後，我們會以電話或 LINE 提供匯款帳號。匯款並回報後五碼，座位就保留給你。</p>
+      <p style="margin-top:28px">不方便線上填？直接打電話報名：<br><a class="tel" href="tel:0988585279">0988-585-279</a></p>
+    </div>
+    <div class="form-card">
+      <form id="form" data-works-form="kinmen-kitchen-1205" novalidate>
+        <div class="field" data-f="name"><label for="f-name">姓名 <span class="req">*</span></label><input id="f-name" name="name" autocomplete="name" required><p class="err">請填寫姓名</p></div>
+        <div class="field" data-f="phone"><label for="f-phone">手機 <span class="req">*</span></label><input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="0912345678" required><p class="err">請填寫正確的手機號碼（09 開頭共 10 碼）</p></div>
+        <div class="field" data-f="email"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email"><p class="err">Email 格式不太對，請再確認</p></div>
+        <div class="field"><label for="f-count">出席人數 <span class="req">*</span></label>
+          <select id="f-count" name="count"><option value="1">1 人（我自己）</option><option value="2">2 人</option><option value="3">3 人</option><option value="4">4 人以上（請在備註說明）</option></select></div>
+        <div class="field"><label>飲食需求（可複選）</label>
+          <div class="checks">
+            <label><input type="checkbox" name="diet" value="不喝酒">不喝酒</label>
+            <label><input type="checkbox" name="diet" value="不吃生食">不吃生食</label>
+            <label><input type="checkbox" name="diet" value="海鮮過敏">海鮮過敏</label>
+            <label><input type="checkbox" name="diet" value="素食">素食</label>
+          </div></div>
+        <div class="field"><label for="f-src">從哪裡知道這場活動？</label>
+          <select id="f-src" name="source"><option value="">請選擇</option><option>朋友轉傳</option><option>LINE 群組</option><option>Facebook</option><option>之前參加過大樹小講</option><option>KR 養生廚房</option><option>其他</option></select></div>
+        <div class="field"><label for="f-note">備註</label><textarea id="f-note" name="note" placeholder="其他飲食需求、同行朋友姓名…"></textarea></div>
+        <button class="btn btn-red" type="submit">送出報名資料</button>
+        <p class="hint" style="font-size:20px;color:var(--muted);margin-top:14px;text-align:center">送出後我們會盡快與你聯絡匯款事宜</p>
+      </form>
+      <div class="success" id="success" role="status" tabindex="-1">
+        <h3>報名資料已送出！</h3>
+        <p>謝謝你，期待 12/5 在 KR 養生廚房見。接下來：</p>
+        <ol>
+          <li>我們會以電話或 LINE 提供匯款帳號</li>
+          <li>匯款 1,000 元（每位），回報帳號後五碼</li>
+          <li>收到確認後，座位就保留給你</li>
+        </ol>
+        <p>有問題請撥 <a href="tel:0988585279">0988-585-279</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p style="font:900 24px var(--serif);color:var(--cream)">秋瑩姐的金門私廚 × AI 餐桌・12/5（六）KR 養生廚房</p>
+    <div class="links">
+      <a href="https://www.tava-ai.com/" target="_blank" rel="noopener">本網頁由 TAVA AI 製作</a>
+      <a href="https://www.bymyway.com/" target="_blank" rel="noopener">出品人 大樹教練</a>
+      <a href="https://event.bymyway.com/curated/rongtree/" target="_blank" rel="noopener">友善連結 榮樹下</a>
+      <a href="https://event.bymyway.com/curated/skyteam/" target="_blank" rel="noopener">顧問師天團・人才軍火庫</a>
+    </div>
+    <p>本頁資訊以主辦單位公告為準；活動內容與菜色如有異動，將另行通知。</p>
+  </div>
+</footer>
+<div class="mobile-cta"><a class="btn btn-red" href="#signup">立即報名・限 20 位</a></div>
+
+<script>
+// mobile menu
+const bg=document.getElementById('burger'),mn=document.getElementById('mnav');
+bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o);bg.textContent=o?'✕ 關閉':'☰ 選單'});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');bg.setAttribute('aria-expanded','false');bg.textContent='☰ 選單'}));
+
+// countdown (Asia/Taipei)
+const START=new Date('2026-12-05T11:30:00+08:00').getTime(),END=new Date('2026-12-05T14:30:00+08:00').getTime();
+const pad=n=>String(n).padStart(2,'0');
+function tick(){const now=Date.now(),cd=document.getElementById('cd'),msg=document.getElementById('cd-msg'),lbl=document.getElementById('cd-lbl');
+  if(now>=END){cd.hidden=true;lbl.hidden=true;msg.hidden=false;msg.textContent='本場活動已圓滿結束，謝謝大家！';return}
+  if(now>=START){cd.hidden=true;lbl.hidden=true;msg.hidden=false;msg.textContent='開席中！秋瑩姐的金門私廚進行中';return}
+  let s=Math.floor((START-now)/1000);const d=Math.floor(s/86400);s%=86400;
+  document.getElementById('cd-d').textContent=d;document.getElementById('cd-h').textContent=pad(Math.floor(s/3600));
+  document.getElementById('cd-m').textContent=pad(Math.floor(s%3600/60));document.getElementById('cd-s').textContent=pad(s%60)}
+tick();setInterval(tick,1000);
+
+// roller digits (pure CSS transform, starts on load)
+document.querySelectorAll('.roll').forEach(el=>{
+  [...el.dataset.roll].forEach(ch=>{
+    if(!/\d/.test(ch)){const s=document.createElement('span');s.className='sep';s.textContent=ch;el.appendChild(s);return}
+    const c=document.createElement('span');c.className='col';
+    for(let i=0;i<=9;i++){const d=document.createElement('i');d.textContent=i;c.appendChild(d)}
+    c.dataset.t=ch;el.appendChild(c)});
+});
+requestAnimationFrame(()=>setTimeout(()=>document.querySelectorAll('.roll .col').forEach((c,i)=>{c.style.transitionDelay=(i*0.12)+'s';c.style.transform=`translateY(-${c.dataset.t}em)`}),250));
+
+// share
+const url=location.href.split('#')[0];
+const txt=document.getElementById('share-text').textContent.trim()+'\n'+url;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;setTimeout(()=>t.textContent='',2600)};
+document.getElementById('copy-btn').onclick=async()=>{try{await navigator.clipboard.writeText(txt);toast('已複製！貼到 LINE 或臉書就可以了')}catch(e){const ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();toast('已複製！')}};
+document.getElementById('share-btn').onclick=async()=>{if(navigator.share){try{await navigator.share({title:document.title,text:txt,url})}catch(e){}}else{document.getElementById('copy-btn').click()}};
+document.getElementById('line-btn').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url);
+
+// form validation + success
+const form=document.getElementById('form');
+function check(f,ok){f.classList.toggle('bad',!ok);return ok}
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const E=form.elements,name=E['name'].value.trim(),phone=E['phone'].value.replace(/[\s-]/g,''),email=E['email'].value.trim();
+  const ok=[check(form.querySelector('[data-f=name]'),!!name),
+    check(form.querySelector('[data-f=phone]'),/^09\d{8}$/.test(phone)),
+    check(form.querySelector('[data-f=email]'),!email||/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))];
+  if(ok.includes(false)){form.querySelector('.bad input')?.focus();return}
+  form.hidden=true;const s=document.getElementById('success');s.classList.add('show');s.focus();
+});
+form.querySelectorAll('input').forEach(i=>i.addEventListener('input',()=>i.closest('.field').classList.remove('bad')));
+</script>
+</body>
+</html>
