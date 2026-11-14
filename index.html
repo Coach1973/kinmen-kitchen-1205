@@ -248,6 +248,7 @@ p{margin:0 0 .9em}
 .checks label{font-weight:400;display:flex;gap:8px;align-items:center;margin:0}
 .checks input{width:24px;height:24px;min-height:0}
 .form-card .btn{width:100%;margin-top:8px}
+.acct{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:14px 0;padding:14px 16px;border:2px dashed var(--red);border-radius:14px;background:#fffaf0;color:var(--ink,#2b1d16);font-size:22px;line-height:1.5}.acct .no{font:900 30px/1.2 var(--serif);letter-spacing:.04em;color:var(--red)}.acct .copy{font:inherit;font-size:20px;padding:6px 14px;border-radius:999px;border:1px solid var(--red);background:#fff;color:var(--red);cursor:pointer}
 .success{display:none;text-align:center;padding:20px 0}
 .success.show{display:block}
 .success h3{font-size:38px;font-weight:900;color:var(--red);margin-bottom:12px}
@@ -616,9 +617,10 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
           <h3>匯款報名，三步驟</h3>
           <ol>
             <li>填寫下方報名表</li>
-            <li>我們會以電話或 LINE 提供匯款帳號</li>
-            <li>匯款 1,500 元後，回報帳號後五碼，座位即保留</li>
+            <li>匯款 1,500 元到下方帳號</li>
+            <li>回報帳號後五碼，座位即保留</li>
           </ol>
+          <div class="acct"><b>匯款帳號</b><span>將來銀行（代碼 823）</span><span class="no" id="acctNo">88660901056777</span><button type="button" class="copy" data-copy="88660901056777">複製帳號</button></div>
         </div>
         <p style="margin:22px 0 0">報名專線<br><a href="tel:0988585279" style="font:900 34px var(--serif);text-decoration:none">0988-585-279</a></p>
         <a class="btn" href="#signup" style="background:#fbf5ea;color:var(--red);margin-top:20px">我要報名</a>
@@ -658,7 +660,7 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
       <h2 id="h-faq">來之前，你可能想問。</h2>
     </div>
     <details><summary>我完全不懂 AI，也可以來嗎？</summary><p>當然可以。這一場是邊吃邊聊，大樹教練會用最白話的方式示範，只要會用手機傳訊息就跟得上。</p></details>
-    <details><summary>費用怎麼付？包含哪些內容？</summary><p>每位 1,500 元，以匯款為主。填完報名表後，我們會提供匯款帳號；匯款後回報帳號後五碼即完成報名。費用包含當天私廚餐點、餐前餐後茶席、AI 分享與音樂藝術單元。</p></details>
+    <details><summary>費用怎麼付？包含哪些內容？</summary><p>每位 1,500 元，以匯款為主。匯款到將來銀行（代碼 823）88660901056777；匯款後回報帳號後五碼即完成報名。費用包含當天私廚餐點、餐前餐後茶席、AI 分享與音樂藝術單元。</p></details>
     <details><summary>名額有多少？怎麼算報到成功？</summary><p>上限 20 位，以完成匯款的順序保留座位，額滿為止。</p></details>
     <details><summary>我不喝酒／當天要開車，可以嗎？</summary><p>可以。金酒咖啡含有高粱酒，未滿 18 歲與要開車的朋友請勿飲用。報名時勾選「不喝酒」，我們會先跟主廚溝通。</p></details>
     <details><summary>我不吃生食、海鮮過敏或吃素怎麼辦？</summary><p>高粱嗆蟹屬於生食級海鮮，石蚵等也是海鮮。請在報名表「飲食需求」寫清楚，我們會事先與秋瑩姐確認能否調整。</p></details>
@@ -710,7 +712,8 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
       <p class="eyebrow">立即報名 ・ RESERVE</p>
       <h2 id="h-signup">二十個位子，<br>留一個給你。</h2>
       <p>12/6（日）11:30–15:30・KR 養生廚房・每位 1,500 元</p>
-      <p style="color:var(--muted)">填好送出後，我們會以電話或 LINE 提供匯款帳號。匯款並回報後五碼，座位就保留給你。</p>
+      <p style="color:var(--muted)">填好送出後，請匯款 1,500 元並回報後五碼，座位就保留給你。</p>
+      <div class="acct"><b>匯款帳號</b><span>將來銀行（代碼 823）</span><span class="no" id="acctNo">88660901056777</span><button type="button" class="copy" data-copy="88660901056777">複製帳號</button></div>
       <p style="margin-top:28px">不方便線上填？直接打電話報名：<br><a class="tel" href="tel:0988585279">0988-585-279</a></p>
     </div>
     <div class="form-card">
@@ -731,14 +734,14 @@ footer a{color:var(--cream);text-decoration:underline;text-underline-offset:4px}
           <select id="f-src" name="source"><option value="">請選擇</option><option>朋友轉傳</option><option>LINE 群組</option><option>Facebook</option><option>之前參加過大樹小講</option><option>KR 養生廚房</option><option>其他</option></select></div>
         <div class="field"><label for="f-note">備註</label><textarea id="f-note" name="note" placeholder="其他飲食需求、同行朋友姓名…"></textarea></div>
         <button class="btn btn-red" type="submit">送出報名資料</button>
-        <p class="hint" style="font-size:20px;color:var(--muted);margin-top:14px;text-align:center">送出後我們會盡快與你聯絡匯款事宜</p>
+        <p class="hint" style="font-size:20px;color:var(--muted);margin-top:14px;text-align:center">送出後請匯款 1,500 元（帳號在左側／上方），並回報帳號後五碼</p>
       </form>
       <div class="success" id="success" role="status" tabindex="-1">
         <h3>報名資料已送出！</h3>
         <p>謝謝你，期待 12/6 在 KR 養生廚房見。接下來：</p>
         <ol>
-          <li>我們會以電話或 LINE 提供匯款帳號</li>
-          <li>匯款 1,500 元（每位），回報帳號後五碼</li>
+          <li>匯款 1,500 元（每位）：將來銀行（代碼 823）<b style="color:var(--red);letter-spacing:.04em">88660901056777</b></li>
+          <li>回報帳號後五碼</li>
           <li>收到確認後，座位就保留給你</li>
         </ol>
         <p>有問題請撥 <a href="tel:0988585279">0988-585-279</a></p>
@@ -797,6 +800,7 @@ document.getElementById('copy-btn').onclick=async()=>{try{await navigator.clipbo
 document.getElementById('share-btn').onclick=async()=>{if(navigator.share){try{await navigator.share({title:document.title,text:txt,url})}catch(e){}}else{document.getElementById('copy-btn').click()}};
 document.getElementById('line-btn').href='https://social-plugins.line.me/lineit/share?url='+encodeURIComponent(url);
 
+document.addEventListener('click',function(e){var b=e.target.closest('.copy');if(!b)return;var t=b.dataset.copy;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='已複製'},function(){b.textContent='請長按帳號複製'})});
 // form validation + success
 const form=document.getElementById('form');
 function check(f,ok){f.classList.toggle('bad',!ok);return ok}
